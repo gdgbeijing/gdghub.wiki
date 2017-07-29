@@ -1,4 +1,4 @@
-作为普通社区成员，您可以通过以下社区官方渠道获取北京 GDG 的最新活动和社区通知。关注后您就是北京 GDG 的社区成员了！
+作为普通社区成员，您可以通过以下社区官方渠道获取北京 GDG 的最新活动和社区通知。加入后您就是北京 GDG 的社区成员了！作为社区成员您需要遵守我们的[社区行为准则](https://github.com/gdgbeijing/gdghub/blob/master/CODE_OF_CONDUCT.md)。
 
 ### <a name="meetup-gdgbeijing"></a>Meetup: [GDG-Beijing](https://www.meetup.com/GDG-Beijing/)
 
