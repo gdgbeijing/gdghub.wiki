@@ -36,6 +36,9 @@ GDG 是由开发者自组织的社区，所以社区成员、讲师和社区组�
 ### 如何与北京 GDG 组织者取得联系
 如果您想参与社区的工作，请参考[如何为社区贡献](https://github.com/gdgbeijing/gdghub/blob/master/CONTRIBUTING.md)。如果您有其它事情想联系北京 GDG 组织者，请发邮件到 beijing-gdg-organizers [at] googlegroups [dot] com 。
 
+### 如何成为 GDG 社区组织者？
+首先请参考[如何为社区贡献](https://github.com/gdgbeijing/gdghub/blob/master/CONTRIBUTING.md)。按照上面的说明，即使您不是社区组织者也可以立刻开始参与社区的工作。如果您已经为社区贡献了一段时间，并且愿意在接下来的较长时间(比如一年内)为社区继续做贡献，那么您可以申请成为社区的正式组织者。
+
 ### 如何联系 Google 公司的工作人员？
 如果你想找 Google 公司的工作人员，那么请和 Google 公司联系。GDG 社区或社区组织者不提供 Google 公司工作人员的个人联系方式。
 
