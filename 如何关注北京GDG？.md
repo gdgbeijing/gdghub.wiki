@@ -2,7 +2,7 @@
 
 ### <a name="meetup-gdgbeijing"></a>Meetup: [GDG-Beijing](https://www.meetup.com/GDG-Beijing/)
 
-Meetup.com 国外老牌线下活动发布平台，2017年7月1日起全球 GDG 正式开始使用 Meetup 作为 GDG 社区活动发布(登记)平台。
+Meetup.com 国外比较流行的一个线下活动发布平台，自2017年7月1日起全球 GDG 正式开始使用 Meetup 作为 GDG 社区活动发布(登记)平台。
 北京 GDG 的 Meetup 首页是 [https://www.meetup.com/GDG-Beijing/](https://www.meetup.com/GDG-Beijing/) 。
 
 您需要注册一个 Meetup 账号，建议 Google 账号登录，然后点击 “Join us” 按钮加入我们，这样以后有任何活动发布您都会收到来自 Meetup 的邮件通知。
