@@ -37,7 +37,10 @@ GDG 是由开发者自组织的社区，所以社区成员、讲师和社区组�
 如果您想参与社区的工作，请参考[如何为社区贡献](https://github.com/gdgbeijing/gdghub/blob/master/CONTRIBUTING.md)。如果您有其它事情想联系北京 GDG 组织者，请发邮件到 beijing-gdg-organizers [at] googlegroups [dot] com 。
 
 ### 如何成为 GDG 社区组织者？
-首先请参考[如何为社区贡献](https://github.com/gdgbeijing/gdghub/blob/master/CONTRIBUTING.md)。按照上面的说明，即使您不是社区组织者也可以立刻开始参与社区的工作。如果您已经为社区贡献了一段时间，并且愿意在接下来的较长时间(比如一年内)为社区继续做贡献，那么您可以申请成为社区的正式组织者。
+首先请参考[如何为社区贡献](https://github.com/gdgbeijing/gdghub/blob/master/CONTRIBUTING.md)。按照上面的说明，即使您不是社区组织者也可以立刻开始参与社区的工作。如果您已经为社区贡献了一段时间，并且愿意在接下来的较长时间(比如一年内)为社区继续做贡献，那么您可以提 issue 申请成为社区的正式组织者。
+
+### GDG 组织者有什么特别的好处吗？
+GDG 组织者和普通志愿者没有本质区别，贡献较多的志愿者就可以申请成为组织者，只想偶尔帮下忙的就是志愿者。Google 对社区贡献较多的志愿者可能会发些小礼物，比如 Android 公仔。还有一些由 Google 主办的活动，会优先考虑给 GDG 组织者一定名额。最高的奖励可能就算 Google I/O 的社区折扣门票了，这个名额社区会按过去一年的组织者、志愿者对社区的贡献来分配。事实上，Google 内部有严格的反贿赂规定，不能直接给组织者钱或价格昂贵的礼物。
 
 ### 如何联系 Google 公司的工作人员？
 如果你想找 Google 公司的工作人员，那么请和 Google 公司联系。GDG 社区或社区组织者不提供 Google 公司工作人员的个人联系方式。
