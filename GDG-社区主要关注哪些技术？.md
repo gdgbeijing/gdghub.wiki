@@ -3,6 +3,8 @@
 
 简单地说，在 [https://developers.google.com/products/](https://developers.google.com/products/) 上列出的所有技术都是 GDG 关注和支持的技术范围。此外与这些相关的开放的、开源的技术也是社区支持的，如 [https://opensource.google.com/projects/](https://opensource.google.com/projects/) 所列的项目。
 
+注：由于国内网络限制，有些技术在国内不可用，特别是需要依赖网络的服务。但这些依然可以作为社区活动的内容，GDG 鼓励开发者个人学习以及面向海外市场使用这些技术开发产品、应用。
+
 ## 一些具体技术
 随着技术的发展和时间的推移，GDG 重点关注的技术也在不断变化。下面列出一些当前 GDG 重点关注的技术：
 - Android 类: Android(最新版本、最佳实践等), Android Studio, Android Wear, Android Things, Google Play(移动出海) 
@@ -23,5 +25,3 @@
 - Google 各种 API 服务: Google Map, YouTube API 等
 - 编程语言：Go, Dart
 - 其它开源技术：Kubernetes, Blockly, gRPC, Flutter 等
-
-注：由于国内网络限制，这些技术并不是在国内都可用，特别是需要依赖网络的服务。但这些依然可以作为社区活动的内容，GDG 鼓励开发者个人学习以及面向海外市场使用这些技术开发产品、应用。
