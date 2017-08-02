@@ -14,6 +14,7 @@
   * [联合创业办公社](https://github.com/gdgbeijing/gdghub/wiki/%E8%81%94%E5%90%88%E5%88%9B%E4%B8%9A%E5%8A%9E%E5%85%AC%E7%A4%BE)
 * [预算与报销](https://github.com/gdgbeijing/gdghub/wiki/%E9%A2%84%E7%AE%97%E4%B8%8E%E6%8A%A5%E9%94%80)
 * [活动发布](https://github.com/gdgbeijing/gdghub/wiki/%E6%B4%BB%E5%8A%A8%E5%8F%91%E5%B8%83)
+* [物资准备](https://github.com/gdgbeijing/gdghub/wiki/%E7%89%A9%E8%B5%84%E5%87%86%E5%A4%87)
 * [活动现场工作](https://github.com/gdgbeijing/gdghub/wiki/%E6%B4%BB%E5%8A%A8%E7%8E%B0%E5%9C%BA%E5%B7%A5%E4%BD%9C)
 * [活动后的工作](https://github.com/gdgbeijing/gdghub/wiki/%E6%B4%BB%E5%8A%A8%E5%90%8E%E7%9A%84%E5%B7%A5%E4%BD%9C)
 * [Meetup 使用入门](https://github.com/gdgbeijing/gdghub/wiki/Meetup-%E4%BD%BF%E7%94%A8%E5%85%A5%E9%97%A8)
