@@ -4,6 +4,7 @@
 * [社区交流群](https://github.com/gdgbeijing/gdghub/wiki/%E7%A4%BE%E5%8C%BA%E4%BA%A4%E6%B5%81%E7%BE%A4)
 * [GDG 社区关注哪些技术？](https://github.com/gdgbeijing/gdghub/wiki/GDG-%E7%A4%BE%E5%8C%BA%E4%B8%BB%E8%A6%81%E5%85%B3%E6%B3%A8%E5%93%AA%E4%BA%9B%E6%8A%80%E6%9C%AF%EF%BC%9F)
 * [与国际接轨](https://github.com/gdgbeijing/gdghub/wiki/%E4%B8%8E%E5%9B%BD%E9%99%85%E6%8E%A5%E8%BD%A8)
+* [北京 GDG 社区活动历史](https://github.com/gdgbeijing/gdghub/blob/master/EVENT_HISTORY.md)
 * [社区行为准则](https://github.com/gdgbeijing/gdghub/blob/master/CODE_OF_CONDUCT.md)
 ### GDG 志愿者向导
 * [如何为社区做贡献](https://github.com/gdgbeijing/gdghub/blob/master/CONTRIBUTING.md)
