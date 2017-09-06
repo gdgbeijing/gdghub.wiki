@@ -52,4 +52,4 @@ GDG 组织者和普通志愿者没有本质区别，贡献较多的志愿者就�
 请访问 [https://careers.google.com/](https://careers.google.com/) 查看。对于应届生还可以关注微信公众账号「Google招聘包打听」。
 
 ### 我的 Play 应用被下架了，我该怎么办？
-Google Play 是由 Google 公司运营管理的，和 GDG 完全无关，请查阅 Google Play 的相关帮助文档或与 Play 的工作人员联系。 
+Google Play 是由 Google 公司运营管理的，和 GDG 完全无关，请查阅 Google Play 的相关帮助文档或与 Play 的工作人员[联系](https://support.google.com/googleplay/android-developer/answer/7218994?hl=zh-Hans)。 
