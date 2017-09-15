@@ -20,4 +20,5 @@
 * [活动现场工作](https://github.com/gdgbeijing/gdghub/wiki/%E6%B4%BB%E5%8A%A8%E7%8E%B0%E5%9C%BA%E5%B7%A5%E4%BD%9C)
 * [活动后的工作](https://github.com/gdgbeijing/gdghub/wiki/%E6%B4%BB%E5%8A%A8%E5%90%8E%E7%9A%84%E5%B7%A5%E4%BD%9C)
 * [Meetup 使用入门](https://github.com/gdgbeijing/gdghub/wiki/Meetup-%E4%BD%BF%E7%94%A8%E5%85%A5%E9%97%A8)
+* [GDG 活跃状态规则](https://github.com/gdgbeijing/gdghub/wiki/GDG-%E6%B4%BB%E8%B7%83%E7%8A%B6%E6%80%81%E8%A7%84%E5%88%99)
 * [第三方合作与赞助](https://github.com/gdgbeijing/gdghub/wiki/%E7%AC%AC%E4%B8%89%E6%96%B9%E5%90%88%E4%BD%9C%E4%B8%8E%E8%B5%9E%E5%8A%A9)
