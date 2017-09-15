@@ -1,5 +1,7 @@
 ## GDG 社区品牌
-GDG 组织者需要有较强的社区品牌意识，在日常和活动的各个环节注意突出社区品牌，特别是社区 Logo 、旗子、易拉宝的使用。GDG 相关的 Logo 素材见[这里](https://github.com/gdgbeijing/gdghub/tree/master/design-resources)。社区活动还需要注意第三方品牌的不合理植入。
+GDG 组织者需要有较强的社区品牌意识，在日常和活动的各个环节注意突出社区品牌，特别是社区 Logo 、旗子、易拉宝的使用。比如在讲台上、签到处摆放社区易拉宝，合影时使用社区旗帜。GDG 相关的 Logo 素材见[这里](https://github.com/gdgbeijing/gdghub/tree/master/design-resources)。
+
+除非有合作关系，否则社区活动应当防止第三方品牌和广告的不合理植入。另外，要注意区分 Google 的品牌与 GDG 社区品牌，不应让其他人误以为 GDG 活动是 Google 官方活动。
 
 ## GDG 活动品牌
 ### 社区常规活动
