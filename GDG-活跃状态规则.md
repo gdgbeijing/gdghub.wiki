@@ -1,3 +1,5 @@
+**一句话概述：Google 对 GDG 活跃度的要求是每 90 天至少要有一场社区活动(以 Meetup 登记来判断)，所以请保证社区活动频率并按时登记。**
+
 As we continue to improve the GDG program, we will start to automate reminders to organizers when their chapter begins to go inactive, to provide the opportunity to become active again.  At the end of this month, we will start sending these reminders.  If your chapter has not hosted an event in a while, please do so as soon as possible to avoid being delisted.
 
 ## What is happening?
