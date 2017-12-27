@@ -7,6 +7,7 @@
 * [北京 GDG 社区活动历史](https://github.com/gdgbeijing/gdghub/blob/master/EVENT_HISTORY.md)
 * [社区行为准则](https://github.com/gdgbeijing/gdghub/blob/master/CODE_OF_CONDUCT.md)
 * [名词解释](https://github.com/gdgbeijing/gdghub/wiki/%E5%90%8D%E8%AF%8D%E8%A7%A3%E9%87%8A)
+* [Newsletters](https://github.com/gdgbeijing/gdghub/wiki/Newsletters)
 ### GDG 志愿者向导
 * [如何为社区做贡献](https://github.com/gdgbeijing/gdghub/blob/master/CONTRIBUTING.md)
 * [社区品牌与活动品牌](https://github.com/gdgbeijing/gdghub/wiki/GDG-%E7%A4%BE%E5%8C%BA%E5%93%81%E7%89%8C%E4%B8%8E%E6%B4%BB%E5%8A%A8%E5%93%81%E7%89%8C)
