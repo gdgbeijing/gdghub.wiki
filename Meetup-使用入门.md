@@ -31,11 +31,11 @@ Meetup event 的 URL 形式为：https://www.meetup.com/GDG-Beijing/events/24108
 
 [[https://github.com/gdgbeijing/gdghub/blob/master/images/meetup/meetup-screenshot-1.png]]
 
-2.选择edit attendees
+2.选择 Event check-in
 
 [[https://github.com/gdgbeijing/gdghub/blob/master/images/meetup/meetup-screenshot-2.png]]
 
-3.点击checked-in
+3.点击 checked-in
 
 [[https://github.com/gdgbeijing/gdghub/blob/master/images/meetup/meetup-screenshot-3.png]]
 
