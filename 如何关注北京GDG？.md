@@ -23,7 +23,3 @@ Meetup.com 国外比较流行的一个线下活动发布平台，自2017年7月1
 访问 [https://groups.google.com/forum/#!forum/beijing-gtug](https://groups.google.com/forum/#!forum/beijing-gtug) ，然后点击 “Join group” 加入邮件列表。
 
 加入后，您可以通过 Web 界面查看、发帖或回复，也可以通过 Email 接收、发帖或回复，邮件地址是 beijing-gtug[#]googlegroups.com 。注：为防止垃圾邮件，在邮件列表中第一次发帖或回复时需要经过管理员人工审核，可能需要等待一段时间才能发出来。您可以随时在 Google group 设置中取消接收邮件。
-
-### <a name="google-plus-gdgbeijing"></a>Google+ 和 Google+ 社群(可选)
-Google+ 链接：[https://plus.google.com/+GdgbeijingOrg/posts](https://plus.google.com/+GdgbeijingOrg/posts)
-现在已经较少维护内容。
