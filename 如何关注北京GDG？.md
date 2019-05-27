@@ -11,11 +11,11 @@ Meetup.com 国外比较流行的一个线下活动发布平台，自2017年7月1
 
 ### <a name="wechat-gdgbeijing"></a>微信公众号: GDG_Beijing
 搜索微信公众号：`北京GDG` (微信昵称)或 `GDG_Beijing` (微信ID) 或扫描下面二维码。
-![北京GDG微信公众号二维码](https://github.com/gdgbeijing/gdghub/blob/master/design-resources/gdg-beijing-logos/wechat_qrcode.jpg)
+![北京GDG微信公众号二维码](https://github.com/gdgbeijing/gdghub/blob/master/design-resources/gdg-beijing-logos/qrcode/wechat_qrcode.jpg)
 
 ### <a name="weibo-gdgbeijing"></a>微博：@北京GDG
 昵称：@北京GDG ，链接：[http://weibo.com/gtug](http://weibo.com/gtug) 或扫描下面二维码。
-![北京GDG微博二维码](https://github.com/gdgbeijing/gdghub/blob/master/design-resources/gdg-beijing-logos/weibo_qrcode.png)
+![北京GDG微博二维码](https://github.com/gdgbeijing/gdghub/blob/master/design-resources/gdg-beijing-logos/qrcode/weibo_qrcode.png)
 
 ### <a name="google-group-gdgbeijing"></a>Google Group 邮件列表
 邮件列表是 GDG 社区最早使用的信息发布和自由交流方式，一直沿用至今。
